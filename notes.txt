@@ -1,2 +1,3 @@
 Line 1:hello git
 Line 2: second change
+Line 3: added on feature branch
