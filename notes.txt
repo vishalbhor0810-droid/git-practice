@@ -1,3 +1,7 @@
-Line 1:hello from MAIN
+HEAD
+Line 1:hello from MAIN and FEATURE
+
+Line 1:hello from MAIN and FEATURE
+feature-title
 Line 2: second change
 Line 3: added on feature branch
